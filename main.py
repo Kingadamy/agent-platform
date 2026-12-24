@@ -3,4 +3,8 @@ app = FastAPI()
 
 @app.get("/health")
 def health():
-    return {"status": "ok"}
+    return {"status": "ok"} 
+
+@app.get("/")
+def root():
+    return {"message": "Agent-platform is running"}
